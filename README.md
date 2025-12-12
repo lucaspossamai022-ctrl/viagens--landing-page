@@ -50,7 +50,7 @@ index.html
         <p>© 2025 TripMe. Todos os direitos reservados.</p>
         <a href="#home" class="voltar">Voltar ao topo</a>
     </footer>
-Style.css
+Z-index css
 /* Configuração geral */
 * {
     margin: 0;
